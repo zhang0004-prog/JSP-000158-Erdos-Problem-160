@@ -3,7 +3,7 @@
 Project ID: JSP-000158  
 Researcher: Hongzhao Zhang (张洪诏)  
 Research status: OPEN / UNRESOLVED  
-Archive update: 16 November 2026
+Archive update: 16 December 2026
 
 This repository is a research archive for Erdős Problem #160. It records finite extremal results, proof manuscripts, structural investigations, computational enumerations, and literature-audit obligations.
 
@@ -24,6 +24,11 @@ The project remains OPEN / UNRESOLVED. The ledger is intentionally scoped and ca
 - no transfer of finite-model conclusions across different definitions or scale systems;
 - no upgrading of partial or intermediate claims to stronger global statements;
 - all unresolved evidence gaps remain explicitly recorded.
+
+## Research reports
+
+- [Master Research Inventory and Mathematical Progress Report V1.0](reports/master-research-inventory-v1.0.md) — consolidated status of proved, conditional, computational, and unresolved research components.
+- [Erdős Problem #160 Research Progress Report](reports/erdos-problem-160.md) — November 2026 progress report.
 
 ## Research workstreams
 
